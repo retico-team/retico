@@ -172,6 +172,18 @@ stop(m1)
       - Module for extracting visual features from images with DINOv3.
 
 ---
+### [retico-doly](https://github.com/retico-team/retico-doly)
+- [DolyArmModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_arm.py)
+  - A module that uses Doly's arms to control its movement.
+- [DolyEyeModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_eye.py) 
+  - A module that uses Doly's eyes to express emotions
+- [DolyCameraModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_camera.py)
+  - A module that tracks the Doly camera
+- [DolySpeakerModule]
+  - A module that use the Doly speaker
+- [DolyControlModule]
+  - A module that lets the user drive Doly around
+---
 
 ### [retico-dopetrack](https://github.com/retico-team/retico-dopetrack)
 - [DopeTrackingModule](https://github.com/retico-team/retico-dopetrack/blob/main/retico_dopetrack/dopetrack.py)
