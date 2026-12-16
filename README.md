@@ -207,7 +207,9 @@ stop(m1)
 
 ---
 
-### [retioc-fastasr]()
+### [retioc-fastasr](https://github.com/retico-team/retico-FASTASR)
+- [FASTASRModule](https://github.com/retico-team/retico-FASTASR/blob/main/retico_fastasr/fastasr.py)
+  - A module that recognizes speech using OLMoASR
 
 ---
 
