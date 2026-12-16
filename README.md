@@ -179,9 +179,9 @@ stop(m1)
   - A module that uses Doly's eyes to express emotions
 - [DolyCameraModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_camera.py)
   - A module that tracks the Doly camera
-- [DolySpeakerModule]
+- [DolySpeakerModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_speaker.py)
   - A module that use the Doly speaker
-- [DolyControlModule]
+- [DolyControlModule](https://github.com/retico-team/retico-doly/blob/main/retico_doly/doly_control.py)
   - A module that lets the user drive Doly around
 ---
 
@@ -204,6 +204,10 @@ stop(m1)
 ### [retico-facedetection](https://github.com/retico-team/retico-facedetection)
 - [FaceDetectionModule](https://github.com/retico-team/retico-facedetection/blob/main/retico_facedetection/face-detect)
   - A module that detects faces in a photo.
+
+---
+
+### [retioc-fastasr]()
 
 ---
 
